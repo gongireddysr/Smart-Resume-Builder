@@ -25,11 +25,11 @@ function LandingNav({ onTryDemo }: LandingNavProps) {
         <a href="/" className="flex items-center gap-2.5">
           <img
             src="/srm-logo.png"
-            alt="Smart Resume Optimizer"
+            alt="SRM"
             className="h-9 w-9 rounded-full border border-white/20 object-cover ring-2 ring-teal-500/40"
           />
           <span className="text-base font-semibold text-white">
-            Smart Resume Optimizer
+            SRM
           </span>
         </a>
 

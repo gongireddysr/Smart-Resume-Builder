@@ -21,9 +21,9 @@ function ApplicationHeader() {
             className="h-9 w-9 rounded-full border border-white/20 object-cover ring-2 ring-teal-500/40"
           />
           <div>
-            <p className="text-base font-semibold text-white">Smart Resume Optimizer</p>
+            <p className="text-base font-semibold text-white">SRM</p>
             <p className="text-xs text-[var(--brand-header-muted)]">
-              Resume tailoring workspace
+              Smart Resume Modifier
             </p>
           </div>
         </a>

@@ -9,7 +9,7 @@ function LandingFooter() {
             aria-hidden="true"
             className="h-8 w-8 rounded-full border border-white/20 object-cover"
           />
-          <span className="text-sm font-semibold text-white">Smart Resume Optimizer</span>
+          <span className="text-sm font-semibold text-white">SRM</span>
         </div>
 
         <p className="max-w-xl text-sm leading-relaxed text-[var(--brand-header-muted)]">
@@ -18,7 +18,7 @@ function LandingFooter() {
         </p>
 
         <p className="text-sm text-[var(--brand-header-muted)]">
-          © {new Date().getFullYear()} Smart Resume Optimizer
+          © {new Date().getFullYear()} SRM
         </p>
       </div>
     </footer>
