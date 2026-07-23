@@ -10,7 +10,7 @@ function HeroSection({ onTryDemo }: HeroSectionProps) {
     <section className="brand-section">
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8 lg:py-24">
         <div className="landing-reveal">
-          <p className="brand-eyebrow mb-4">ATS Resume Optimizer</p>
+          <p className="brand-eyebrow mb-4">SRM · Smart Resume Modifier</p>
           <h1 className="brand-heading text-4xl sm:text-5xl lg:leading-[1.1]">
             Tailor your resume to every job posting
           </h1>
